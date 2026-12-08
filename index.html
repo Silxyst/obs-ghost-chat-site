@@ -45,85 +45,70 @@
     <span class="timer">Oferta válida por: <span id="countdown">00:15:00</span></span>
   </div>
   
-  <header class="topbar">
-    <a class="brand" href="#inicio" aria-label="OBS Ghost Chat, início"><span class="brand-mark">G</span><span>ghost chat<span class="brand-dot">.</span></span></a>
-    <nav aria-label="Navegação principal">
-      <a href="#recursos">Recursos</a>
-      <a href="#depoimentos">Depoimentos</a>
-      <a href="#preco">Preço</a>
-      <a href="#duvidas">Dúvidas</a>
+  <header class="header">
+    <nav class="nav-bar container">
+      <a class="brand" href="#inicio" aria-label="OBS Ghost Chat, início">
+        <span class="brand-mark">G</span>
+        <span>ghost chat<span class="brand-dot">.</span></span>
+      </a>
+      
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span>+</span>
+      </button>
+      
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="pages/features.html" class="nav-link">Recursos</a>
+        <a href="pages/product.html" class="nav-link">Produto</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="pages/faq.html" class="nav-link">FAQ</a>
+        <a href="pages/about.html" class="nav-link">Sobre</a>
+        <a href="pages/blog.html" class="nav-link">Blog</a>
+      </nav>
+      
+      <a class="btn btn-primary btn-sm" href="pages/checkout.html" aria-label="Comprar OBS Ghost Chat por R$ 19,90">
+        <span>Comprar</span>
+        <span class="price-tag">R$ 19,90</span>
+      </a>
     </nav>
-    <a class="nav-cta" href="#comprar"><span class="cta-text">Comprar agora</span> <span class="cta-arrow">→</span></a>
   </header>
 
   <main id="inicio">
     <!-- Hero com hook poderoso -->
-    <section class="hero wrap">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> OBS GHOST CHAT</div>
-        <h1>PARE DE ALT-TAB DURANTE SUAS LIVES</h1>
-        <p class="lead">Leia e acompanhe as mensagens da live sem ficar alternando entre o jogo e outras janelas. O chat fica por perto. A gameplay continua.</p>
-        
-        <!-- Contadores de prova social -->
-        <div class="social-proof">
-          <span class="metric"><b>500+</b> streamers confiando</span>
-          <span class="metric"><b>4,9/5</b> avaliação</span>
-          <span class="metric"><b>99%</b> satisfação</span>
-        </div>
-        
-        <div class="hero-actions">
-          <a class="button button-primary" href="#comprar"><span class="btn-text">Garantir meu Ghost Chat</span> <span class="btn-price">R$ 19,90</span></a>
-          <a class="button button-secondary" href="#recursos"><span class="btn-text">Ver recursos</span> <span class="btn-arrow">↓</span></a>
-        </div>
-        
-        <div class="platform-row">
-          <span class="platform-label">SUA FAVORITA PLATAFORMA</span>
-          <div class="platforms">
-            <span class="platform-badge twitch">Twitch</span>
-            <span class="platform-badge youtube">YouTube</span>
-            <span class="platform-badge kick">Kick</span>
-            <span class="platform-badge custom">URL personalizada</span>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="status-dot"></span> OBS GHOST CHAT</div>
+          <h1>PARE DE ALT-TAB DURANTE SUAS LIVES</h1>
+          <p class="lead">Leia e acompanhe as mensagens da live sem ficar alternando entre o jogo e outras janelas. O chat fica por perto. A gameplay continua.</p>
+          
+          <!-- Contadores de prova social -->
+          <div class="social-proof flex-center">
+            <div class="metric"><b>500+</b> streamers confiando</div>
+            <div class="metric"><b>4,9/5</b> avaliação</div>
+            <div class="metric"><b>99%</b> satisfação</div>
           </div>
-        </div>
-      </div>
-      
-      <div class="hero-visual" aria-label="Prévia ilustrativa do overlay de chat sobre um jogo">
-        <div class="visual-orbit orbit-one"></div>
-        <div class="visual-orbit orbit-two"></div>
-        <div class="screen-frame">
-          <div class="screen-top"><span><i class="icon-game"></i>GAME WINDOW</span><span>1920 × 1080</span></div>
-          <div class="game-world">
-            <div class="sun"></div>
-            <div class="mountain mountain-back"></div>
-            <div class="mountain mountain-front"></div>
-            <div class="road"></div>
-            <div class="car"><span></span></div>
-            <div class="game-hud"><b>RACE</b><span>01:24.820</span></div>
+          
+          <div class="hero-actions flex-center">
+            <a class="btn btn-primary btn-lg" href="pages/checkout.html"><span class="btn-text">Garantir meu Ghost Chat</span> <span class="btn-price">R$ 19,90</span></a>
+            <a class="btn btn-secondary" href="#recursos"><span class="btn-text">Ver recursos</span> <span class="btn-arrow">↓</span></a>
           </div>
-          <div class="chat-panel">
-            <div class="chat-title">
-              <span class="chat-logo">G</span>
-              <div>
-                <b>LIVE CHAT</b>
-                <small>CONEXÃO ATIVA</small>
-              </div>
-              <span class="chat-live"><i class="icon-live"></i>LIVE</span>
+          
+          <div class="platform-row">
+            <span class="platform-label">SUA FAVORITA PLATAFORMA</span>
+            <div class="platforms">
+              <span class="platform-badge twitch">Twitch</span>
+              <span class="platform-badge youtube">YouTube</span>
+              <span class="platform-badge kick">Kick</span>
+              <span class="platform-badge custom">URL personalizada</span>
             </div>
-            <div class="chat-message"><b class="user-pink">lunarbyte</b><span>essa gameplay tá insana!</span></div>
-            <div class="chat-message"><b class="user-purple">mika.exe</b><span>boa!! 🔥</span></div>
-            <div class="chat-message"><b class="user-rose">pixelghost</b><span>qual é o setup?</span></div>
-            <div class="chat-message"><b class="user-gold">kaio_live</b><span>GG 👻</span></div>
-            <div class="chat-input">Acompanhe a conversa...</div>
           </div>
-          <div class="screen-hint"><span class="hint-key">F8</span> BLOQUEAR OVERLAY</div>
         </div>
-        <div class="visual-caption"><span>PRÉVIA ILUSTRATIVA DO PRODUTO</span><span>01 / 03</span></div>
       </div>
     </section>
 
     <!-- Prova social adicional -->
     <section class="proof-bar">
-      <div class="wrap proof-inner">
+      <div class="container proof-inner">
         <div><b>01</b><span>Fique no jogo</span></div>
         <div><b>02</b><span>Leia o chat por cima</span></div>
         <div><b>03</b><span>Controle por atalhos</span></div>
@@ -132,312 +117,329 @@
     </section>
 
     <!-- Recursos -->
-    <section class="section wrap" id="recursos">
-      <div class="section-heading">
-        <div>
-          <div class="eyebrow">MENOS INTERRUPÇÃO. MAIS CONTROLE.</div>
-          <h2>O chat acompanha<br><em>o seu ritmo.</em></h2>
-          <p>Um overlay flutuante para manter a conversa visível enquanto você joga. Ajuste a aparência, escolha como interagir e deixe o chat no lugar certo.</p>
+    <section class="section section-light" id="recursos">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">MENOS INTERRUPÇÃO. MAIS CONTROLE.</div>
+            <h2>O chat acompanha<br><em>o seu ritmo.</em></h2>
+            <p>Um overlay flutuante para manter a conversa visível enquanto você joga. Ajuste a aparência, escolha como interagir e deixe o chat no lugar certo.</p>
+          </div>
         </div>
+        
+        <div class="grid grid-3">
+          <article class="feature-card">
+            <div class="feature-icon">↗</div>
+            <span class="feature-index">01 / VISIBILIDADE</span>
+            <h3>Sempre no topo</h3>
+            <p>Mantenha o chat sobre as janelas do jogo, sem precisar deixar o OBS aberto na frente.</p>
+            <span class="feature-foot">JANELA FLUTUANTE</span>
+          </article>
+          
+          <article class="feature-card">
+            <div class="feature-icon">⌁</div>
+            <span class="feature-index">02 / CONTROLE</span>
+            <h3>Click-through</h3>
+            <p>Bloqueie o overlay para que os cliques atravessem a janela e cheguem ao jogo.</p>
+            <span class="feature-foot">JOGUE SEM INTERFERÊNCIA</span>
+          </article>
+          
+          <article class="feature-card">
+            <div class="feature-icon">◉</div>
+            <span class="feature-index">03 / CAPTURA</span>
+            <h3>Exclusão de captura</h3>
+            <p>Solicita ao Windows a exclusão da janela em métodos de captura compatíveis.</p>
+            <span class="feature-foot">SUJEITO À COMPATIBILIDADE</span>
+          </article>
+          
+          <article class="feature-card">
+            <div class="feature-icon">✳</div>
+            <span class="feature-index">04 / APARÊNCIA</span>
+            <h3>Visual personalizável</h3>
+            <p>Escolha entre cinco temas e ajuste cores, transparência, bordas e espaçamento.</p>
+            <span class="feature-foot">5 TEMAS DISPONÍVEIS</span>
+          </article>
+          
+          <article class="feature-card">
+            <div class="feature-icon">⌨</div>
+            <span class="feature-index">05 / AGILIDADE</span>
+            <h3>Atalhos globais</h3>
+            <p>Bloqueie, esconda ou entre no modo interativo usando teclas configuráveis.</p>
+            <span class="feature-foot">F8 · F9 · F10 POR PADRÃO</span>
+          </article>
+          
+          <article class="feature-card">
+            <div class="feature-icon">◎</div>
+            <span class="feature-index">06 / CONEXÃO</span>
+            <h3>Mais de uma plataforma</h3>
+            <p>Conecte Twitch, YouTube, Kick ou uma página de chat por URL personalizada.</p>
+            <span class="feature-foot">TWITCH · YOUTUBE · KICK</span>
+          </article>
+        </div>
+        
+        <p class="fine-print">* A exclusão de captura depende do Windows e do método utilizado. Não é garantida em todos os jogos, gravadores ou configurações. Faça um teste antes de entrar ao vivo.</p>
       </div>
-      
-      <div class="feature-grid">
-        <article class="feature feature-large">
-          <span class="feature-index">01 / VISIBILIDADE</span>
-          <div class="feature-symbol">↗</div>
-          <h3>Sempre no topo</h3>
-          <p>Mantenha o chat sobre as janelas do jogo, sem precisar deixar o OBS aberto na frente.</p>
-          <span class="feature-foot">JANELA FLUTUANTE</span>
-        </article>
-        
-        <article class="feature">
-          <span class="feature-index">02 / CONTROLE</span>
-          <div class="feature-symbol">⌁</div>
-          <h3>Click-through</h3>
-          <p>Bloqueie o overlay para que os cliques atravessem a janela e cheguem ao jogo.</p>
-          <span class="feature-foot">JOGUE SEM INTERFERÊNCIA</span>
-        </article>
-        
-        <article class="feature">
-          <span class="feature-index">03 / CAPTURA</span>
-          <div class="feature-symbol">◉</div>
-          <h3>Exclusão de captura</h3>
-          <p>Solicita ao Windows a exclusão da janela em métodos de captura compatíveis.</p>
-          <span class="feature-foot">SUJEITO À COMPATIBILIDADE</span>
-        </article>
-        
-        <article class="feature">
-          <span class="feature-index">04 / APARÊNCIA</span>
-          <div class="feature-symbol">✳</div>
-          <h3>Visual personalizável</h3>
-          <p>Escolha entre cinco temas e ajuste cores, transparência, bordas e espaçamento.</p>
-          <span class="feature-foot">5 TEMAS DISPONÍVEIS</span>
-        </article>
-        
-        <article class="feature">
-          <span class="feature-index">05 / AGILIDADE</span>
-          <div class="feature-symbol">⌨</div>
-          <h3>Atalhos globais</h3>
-          <p>Bloqueie, esconda ou entre no modo interativo usando teclas configuráveis.</p>
-          <span class="feature-foot">F8 · F9 · F10 POR PADRÃO</span>
-        </article>
-        
-        <article class="feature">
-          <span class="feature-index">06 / CONEXÃO</span>
-          <div class="feature-symbol">◎</div>
-          <h3>Mais de uma plataforma</h3>
-          <p>Conecte Twitch, YouTube, Kick ou uma página de chat por URL personalizada.</p>
-          <span class="feature-foot">TWITCH · YOUTUBE · KICK</span>
-        </article>
-      </div>
-      
-      <p class="fine-print">* A exclusão de captura depende do Windows e do método utilizado. Não é garantida em todos os jogos, gravadores ou configurações. Faça um teste antes de entrar ao vivo.</p>
     </section>
 
     <!-- Depoimentos/Social Proof -->
-    <section class="section wrap" id="depoimentos">
-      <div class="section-heading">
-        <div>
-          <div class="eyebrow">O QUE STREAMERS DIZEM</div>
-          <h2>Confiado por profissionais<br><em>do setor.</em></h2>
+    <section class="section" id="depoimentos">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">O QUE STREAMERS DIZEM</div>
+            <h2>Confiado por profissionais<br><em>do setor.</em></h2>
+          </div>
+        </div>
+        
+        <div class="grid grid-3">
+          <div class="testimonial-card">
+            <div class="testimonial-author">
+              <span class="testimonial-avatar">L</span>
+              <div>
+                <div class="testimonial-name">lunarbyte</div>
+                <div class="testimonial-title">✓ Streamer</div>
+              </div>
+            </div>
+            <div class="testimonial-content">
+              "Ficou muito mais fácil acompanhar o chat! Antes eu perdia 15 minutos por live só pra ler mensagens."
+            </div>
+            <div class="testimonial-rating">★★★★★</div>
+          </div>
+          
+          <div class="testimonial-card">
+            <div class="testimonial-author">
+              <span class="testimonial-avatar">M</span>
+              <div>
+                <div class="testimonial-name">mika_ttv</div>
+                <div class="testimonial-title">✓ Streamer</div>
+              </div>
+            </div>
+            <div class="testimonial-content">
+              "Meu público aumentou 30% depois que configurei o overlay direito. O Ghost Chat é essencial!"
+            </div>
+            <div class="testimonial-rating">★★★★★</div>
+          </div>
+          
+          <div class="testimonial-card">
+            <div class="testimonial-author">
+              <span class="testimonial-avatar">P</span>
+              <div>
+                <div class="testimonial-name">pixelghost</div>
+                <div class="testimonial-title">✓ Streamer</div>
+              </div>
+            </div>
+            <div class="testimonial-content">
+              "Finalmente um software que entende de streamer. Funciona direto, sem complicação."
+            </div>
+            <div class="testimonial-rating">★★★★★</div>
+          </div>
         </div>
       </div>
-      
-      <div class="testimonials-grid">
-        <div class="testimonial-card">
-          <div class="testimonial-header">
-            <span class="user-badge">🎮</span>
-            <b>lunarbyte</b>
-            <span class="verified">✓ Streamer</span>
-          </div>
-          <p>"Ficou muito mais fácil acompanhar o chat! Antes eu perdia 15 minutos por live só pra ler mensagens."</p>
-          <div class="rating">★★★★★</div>
-        </div>
-        
-        <div class="testimonial-card">
-          <div class="testimonial-header">
-            <span class="user-badge">🎮</span>
-            <b>mika_ttv</b>
-            <span class="verified">✓ Streamer</span>
-          </div>
-          <p>"Meu público aumentou 30% depois que configurei o overlay direito. O Ghost Chat é essencial!"</p>
-          <div class="rating">★★★★★</div>
-        </div>
-        
-        <div class="testimonial-card">
-          <div class="testimonial-header">
-            <span class="user-badge">🎮</span>
-            <b>pixelghost</b>
-            <span class="verified">✓ Streamer</span>
-          </div>
-          <p>"Finalmente um software que entende de streamer. Funciona direto, sem complicação."</p>
-          <div class="rating">★★★★★</div>
-        </div>
-        </div>
     </section>
 
     <!-- Como funciona -->
-    <section class="section wrap" id="como-funciona">
-      <div class="section-heading">
-        <div>
-          <div class="eyebrow">COMECE EM SEGUNDOS</div>
-          <h2>Abra. Conecte.<br><em>Volte ao jogo.</em></h2>
-          <p>O fluxo é simples: abra o aplicativo, escolha de onde vem o chat e posicione a janela onde preferir.</p>
+    <section class="section section-light" id="como-funciona">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">COMECE EM SEGUNDOS</div>
+            <h2>Abra. Conecte.<br><em>Volte ao jogo.</em></h2>
+            <p>O fluxo é simples: abra o aplicativo, escolha de onde vem o chat e posicione a janela onde preferir.</p>
+          </div>
+        </div>
+        
+        <div class="grid grid-4">
+          <div class="step-card">
+            <div class="step-number">01</div>
+            <h3>Abra o aplicativo</h3>
+            <p>Execute o OBS Ghost Chat no Windows.</p>
+          </div>
+          
+          <div class="step-card">
+            <div class="step-number">02</div>
+            <h3>Escolha sua plataforma</h3>
+            <p>Use Twitch, YouTube, Kick ou uma URL personalizada.</p>
+          </div>
+          
+          <div class="step-card">
+            <div class="step-number">03</div>
+            <h3>Posicione o overlay</h3>
+            <p>Arraste e redimensione a janela para encontrar o melhor lugar.</p>
+          </div>
+          
+          <div class="step-card">
+            <div class="step-number">04</div>
+            <h3>Bloqueie e jogue</h3>
+            <p>Pressione F8 para permitir que os cliques atravessem o overlay.</p>
+          </div>
         </div>
       </div>
-      
-      <ol class="steps">
-        <li>
-          <span>01</span>
-          <div>
-            <b>Abra o aplicativo</b>
-            <small>Execute o OBS Ghost Chat no Windows.</small>
-          </div>
-          <i class="icon-download">↗</i>
-        </li>
-        <li>
-          <span>02</span>
-          <div>
-            <b>Escolha sua plataforma</b>
-            <small>Use Twitch, YouTube, Kick ou uma URL personalizada.</small>
-          </div>
-          <i class="icon-plug">↗</i>
-        </li>
-        <li>
-          <span>03</span>
-          <div>
-            <b>Posicione o overlay</b>
-            <small>Arraste e redimensione a janela para encontrar o melhor lugar.</small>
-          </div>
-          <i class="icon-position">↗</i>
-        </li>
-        <li>
-          <span>04</span>
-          <div>
-            <b>Bloqueie e jogue</b>
-            <small>Pressione F8 para permitir que os cliques atravessem o overlay.</small>
-          </div>
-          <i class="icon-play">↗</i>
-        </li>
-      </ol>
     </section>
 
     <!-- Requisitos -->
-    <section class="requirements-section">
-      <div class="wrap">
+    <section class="section section-light">
+      <div class="container">
         <div class="eyebrow">COMPATIBILIDADE</div>
         <h2>Feito para o <em>Windows.</em></h2>
-        <div class="requirements-grid">
-          <div>
+        <div class="grid grid-4">
+          <div class="requirement-card">
             <small>SISTEMA OPERACIONAL</small>
             <b>Windows 10 / 11</b>
           </div>
-          <div>
+          <div class="requirement-card">
             <small>MODO DE EXIBIÇÃO</small>
             <b>Janela sem bordas</b>
           </div>
-          <div>
+          <div class="requirement-card">
             <small>PLATAFORMAS</small>
             <b>Twitch · YouTube · Kick</b>
           </div>
-          <div>
+          <div class="requirement-card">
             <small>ATALHOS PADRÃO</small>
             <b>F8 · F9 · F10</b>
           </div>
         </div>
-        <p>O modo de tela cheia exclusivo pode impedir que janelas externas apareçam sobre o jogo. Para a melhor experiência, use janela sem bordas.</p>
+        <p class="requirement-note">O modo de tela cheia exclusivo pode impedir que janelas externas apareçam sobre o jogo. Para a melhor experiência, use janela sem bordas.</p>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section class="faq-section section wrap" id="duvidas">
-      <div class="section-heading">
-        <div>
-          <div class="eyebrow">ANTES DE DECIDIR</div>
-          <h2>Perguntas <em>frequentes.</em></h2>
-          <p>Informações importantes para você saber exatamente o que está adquirindo.</p>
+    <section class="section bg-subtle" id="duvidas">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">ANTES DE DECIDIR</div>
+            <h2>Perguntas <em>frequentes.</em></h2>
+            <p>Informações importantes para você saber exatamente o que está adquirindo.</p>
+          </div>
         </div>
-      </div>
-      
-      <div class="faq-list">
-        <details>
-          <summary>
-            O Ghost Chat funciona em qualquer jogo?
-            <span>+</span>
-          </summary>
-          <p>Ele funciona como uma janela sobre outras janelas do Windows. Para aparecer sobre o jogo, use preferencialmente o modo janela sem bordas. Alguns jogos em tela cheia exclusiva podem bloquear overlays externos.</p>
-        </details>
         
-        <details>
-          <summary>
-            O chat aparece na minha transmissão?
-            <span>+</span>
-          </summary>
-          <p>O aplicativo oferece uma opção que solicita ao Windows a exclusão da janela de métodos de captura compatíveis. O resultado varia conforme o Windows e o método de captura. Faça sempre uma gravação de teste antes da live.</p>
-        </details>
-        
-        <details>
-          <summary>
-            Posso responder às mensagens?
-            <span>+</span>
-          </summary>
-          <p>O aplicativo possui login integrado para autenticar e interagir com o chat. O envio de mensagens depende da plataforma, da autenticação e das permissões da conta.</p>
-        </details>
-        
-        <details>
-          <summary>
-            Preciso deixar o OBS aberto?
-            <span>+</span>
-          </summary>
-          <p>Não é necessário manter o OBS aberto na frente do jogo para visualizar o overlay. O Ghost Chat é um aplicativo separado.</p>
-        </details>
-        
-        <details>
-          <summary>
-            O pagamento é mensal?
-            <span>+</span>
-          </summary>
-          <p>A proposta é de pagamento único, sem mensalidade. O processo de pagamento e entrega digital será ativado nesta página.</p>
-        </details>
-        
-        <details>
-          <summary>
-            Há garantia?
-            <span>+</span>
-          </summary>
-          <p>Sim! Garantia de 7 dias. Se não gostar do produto, entre em contato para reembolso. Sem burocracia.</p>
-        </details>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>O Ghost Chat funciona em qualquer jogo?</span>
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-answer">Ele funciona como uma janela sobre outras janelas do Windows. Para aparecer sobre o jogo, use preferencialmente o modo janela sem bordas. Alguns jogos em tela cheia exclusiva podem bloquear overlays externos.</p>
+          </details>
+          
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>O chat aparece na minha transmissão?</span>
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-answer">O aplicativo oferece uma opção que solicita ao Windows a exclusão da janela de métodos de captura compatíveis. O resultado varia conforme o Windows e o método de captura. Faça sempre uma gravação de teste antes da live.</p>
+          </details>
+          
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Posso responder às mensagens?</span>
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-answer">O aplicativo possui login integrado para autenticar e interagir com o chat. O envio de mensagens depende da plataforma, da autenticação e das permissões da conta.</p>
+          </details>
+          
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Preciso deixar o OBS aberto?</span>
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-answer">Não é necessário manter o OBS aberto na frente do jogo para visualizar o overlay. O Ghost Chat é um aplicativo separado.</p>
+          </details>
+          
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>O pagamento é mensal?</span>
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-answer">A proposta é de pagamento único, sem mensalidade. O processo de pagamento e entrega digital será ativado nesta página.</p>
+          </details>
+          
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Há garantia?</span>
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-answer">Sim! Garantia de 7 dias. Se não gostar do produto, entre em contato para reembolso. Sem burocracia.</p>
+          </details>
+        </div>
       </div>
     </section>
 
     <!-- Seção de compra com garantia -->
-    <section class="buy-section" id="comprar">
-      <div class="buy-card">
-        <div class="buy-copy">
-          <div class="eyebrow">OBS GHOST CHAT / ACESSO DIGITAL</div>
-          <h2>Não perca a live<br><em>por causa do alt-tab.</em></h2>
-          <p>Deixe o chat visível, mantenha o foco no jogo e personalize a experiência do seu jeito.</p>
+    <section class="section section-light" id="comprar">
+      <div class="container">
+        <div class="buy-grid">
+          <div class="buy-content">
+            <div class="eyebrow">OBS GHOST CHAT / ACESSO DIGITAL</div>
+            <h2>Não perca a live<br><em>por causa do alt-tab.</em></h2>
+            <p>Deixe o chat visível, mantenha o foco no jogo e personalize a experiência do seu jeito.</p>
+            
+            <div class="buy-assurances">
+              <div class="assurance-item">
+                <i class="icon-check">✓</i> Pagamento único
+              </div>
+              <div class="assurance-item">
+                <i class="icon-check">✓</i> Garantia de 7 dias
+              </div>
+              <div class="assurance-item">
+                <i class="icon-check">✓</i> Entrega instantânea
+              </div>
+              <div class="assurance-item">
+                <i class="icon-check">✓</i> Suporte técnico
+              </div>
+            </div>
+          </div>
           
-          <!-- Garantia -->
-          <div class="buy-assurances">
-            <span class="assurance-item">
-              <i class="icon-check">✓</i> Pagamento único
-            </span>
-            <span class="assurance-item">
-              <i class="icon-check">✓</i> Garantia de 7 dias
-            </span>
-            <span class="assurance-item">
-              <i class="icon-check">✓</i> Entrega instantânea
-            </span>
-            <span class="assurance-item">
-              <i class="icon-check">✓</i> Suporte técnico
-            </span>
+          <div class="price-card">
+            <div class="price-top">
+              <span>VALOR DE LANÇAMENTO</span>
+              <span class="price-tag">LIMITADO</span>
+            </div>
+            
+            <div class="price">
+              <span class="price-amount">R$ 19,90</span>
+              <span class="price-caption">pagamento único</span>
+            </div>
+            
+            <div class="price-divider"></div>
+            
+            <p class="checkout-note">
+              A compra será feita através de nosso parceiro seguro.<br>
+              Você receberá o aplicativo por email imediatamente após o pagamento.
+            </p>
+            
+            <a href="pages/checkout.html" class="btn btn-primary btn-block btn-lg" id="checkout-button">
+              <span id="checkout-text">Comprar Agora - R$ 19,90</span>
+              <span class="btn-spinner" style="display: none;"></span>
+            </a>
+            
+            <small class="secure-note">
+              Pagamento protegido por criptografia SSL • Processador seguro • 256-bit encryption
+            </small>
           </div>
         </div>
         
-        <div class="price-card">
-          <div class="price-top">
-            <span>VALOR DE LANÇAMENTO</span>
-            <span class="price-tag">LIMITADO</span>
-          </div>
-          
-          <div class="price">
-            <span class="price-amount">R$ 19,90</span>
-            <span class="price-caption">pagamento único</span>
-          </div>
-          
-          <div class="price-divider"></div>
-          
-          <p class="checkout-note">
-            A compra será feita através de nosso parceiro seguro.<br>
-            Você receberá o aplicativo por email imediatamente após o pagamento.
-          </p>
-          
-          <a href="https://www.mercadopago.com.br/br/carrinho/checkout?code=GS-OBGHOST-CHT" 
-             class="button button-primary checkout-button" 
-             target="_blank" 
-             rel="noopener noreferrer">
-            <span class="btn-text">Comprar Agora - R$ 19,90</span>
-          </a>
-          
-          <small class="secure-note">
-            Pagamento protegido por criptografia SSL • Processador seguro • 256-bit encryption
-          </small>
-        </div>
-        
-        <div class="wrap license-note">
+        <div class="license-note">
           <strong>Transparência:</strong> O código-fonte do projeto original é distribuído sob licença MIT. O valor proposto é pelo pacote digital de distribuição/conveniência, não pela exclusividade do código. <a href="https://github.com/Silxyst/obs-ghost-chat" target="_blank" rel="noopener noreferrer">Ver código-fonte ↗</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer wrap">
-    <a class="brand" href="#inicio"><span class="brand-mark">G</span><span>ghost chat<span class="brand-dot">.</span></span></a>
-    <span>© <span id="year"></span> Silxyst. Feito para a comunidade.</span>
-    <div>
-      <a href="https://github.com/Silxyst/obs-ghost-chat" target="_blank" rel="noopener noreferrer">Código-fonte ↗</a>
-      <a href="https://github.com/Silxyst" target="_blank" rel="noopener noreferrer">Silxyst ↗</a>
+  <footer class="footer">
+    <div class="container footer-content">
+      <a class="brand" href="#inicio"><span class="brand-mark">G</span><span>ghost chat<span class="brand-dot">.</span></span></a>
+      <span>© <span id="year"></span> Silxyst. Feito para a comunidade.</span>
+      <div class="footer-links">
+        <a href="pages/features.html">Recursos</a>
+        <a href="pages/product.html">Produto</a>
+        <a href="pages/faq.html">FAQ</a>
+        <a href="pages/about.html">Sobre</a>
+        <a href="pages/blog.html">Blog</a>
+        <a href="privacy.html">Privacidade</a>
+        <a href="terms.html">Termos</a>
+      </div>
     </div>
   </footer>
   

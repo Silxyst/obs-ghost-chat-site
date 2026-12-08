@@ -92,10 +92,49 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   });
 });
 
-// Fecha mobile menu quando clica fora
+// Mobile Menu Toggle
+const mobileMenuToggle = document.querySelector('.menu-toggle');
+const mobileNavLinks = document.querySelector('.nav-links');
+
+if (mobileMenuToggle && mobileNavLinks) {
+  mobileMenuToggle.addEventListener('click', function(e) {
+    e.stopPropagation();
+    const isActive = mobileNavLinks.classList.contains('active');
+    mobileNavLinks.classList.toggle('active');
+    mobileMenuToggle.setAttribute('aria-expanded', !isActive);
+    
+    // Rotate the + icon to X when open
+    const span = this.querySelector('span');
+    if (span) {
+      span.textContent = isActive ? '+' : '×';
+    }
+  });
+}
+
+// Close mobile menu when clicking outside
 document.addEventListener('click', (e) => {
-  const mobileNav = document.querySelector('nav');
-  if (mobileNav && !mobileNav.contains(e.target) && !e.target.closest('.nav-cta')) {
-    // Pode adicionar lógica de mobile menu aqui
+  if (mobileNavLinks && mobileNavLinks.classList.contains('active')) {
+    if (!mobileNavLinks.contains(e.target) && !mobileMenuToggle.contains(e.target)) {
+      mobileNavLinks.classList.remove('active');
+      if (mobileMenuToggle) {
+        mobileMenuToggle.setAttribute('aria-expanded', 'false');
+        const span = mobileMenuToggle.querySelector('span');
+        if (span) {
+          span.textContent = '+';
+        }
+      }
+    }
+  }
+});
+
+// Close mobile menu when resizing to desktop
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 1024) {
+    if (mobileNavLinks) mobileNavLinks.classList.remove('active');
+    if (mobileMenuToggle) {
+      mobileMenuToggle.setAttribute('aria-expanded', 'false');
+      const span = mobileMenuToggle.querySelector('span');
+      if (span) span.textContent = '+';
+    }
   }
 });

@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10070c">
+  <meta name="description" content="OBS Ghost Chat - Perguntas frequentes sobre o produto, funcionalidades e suporte.">
+  
+  <!-- Segurança -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  
+  <title>FAQ - OBS Ghost Chat</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+
+<body>
+  <!-- Anúncio -->
+  <div class="announcement">
+    <span class="status-dot"></span> 
+    <span class="announcement-text">20% OFF com cupom: LIVE2026</span>
+    <span class="announcement-sep">|</span>
+    <span class="timer">Oferta válida por: <span id="countdown">00:15:00</span></span>
+  </div>
+  
+  <header class="header">
+    <nav class="nav-bar container">
+      <a class="brand" href="../index.html" aria-label="OBS Ghost Chat, início">
+        <span class="brand-mark">G</span>
+        <span>ghost chat<span class="brand-dot">.</span></span>
+      </a>
+      
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span>+</span>
+      </button>
+      
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="features.html" class="nav-link">Recursos</a>
+        <a href="product.html" class="nav-link">Produto</a>
+        <a href="faq.html" class="nav-link-active">FAQ</a>
+        <a href="about.html" class="nav-link">Sobre</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+      </nav>
+      
+      <a class="btn btn-primary btn-sm" href="checkout.html" aria-label="Comprar OBS Ghost Chat por R$ 19,90">
+        <span>Comprar</span>
+        <span class="price-tag">R$ 19,90</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- FAQ Hero -->
+    <section class="hero hero-small">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">PERGUNTAS FREQUENTES</div>
+          <h1>Tire suas dúvidas</h1>
+          <p class="lead">Encontre respostas para as perguntas mais comuns sobre o OBS Ghost Chat</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-light">
+      <div class="container">
+        <div class="grid grid-2">
+          <!-- FAQ List -->
+          <div>
+            <h2>Funcionamento</h2>
+            
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span>O Ghost Chat funciona em qualquer jogo?</span>
+                  <span class="icon">+</span>
+                </summary>
+                <p class="faq-answer">Sim! O Ghost Chat funciona como uma janela sobre outras janelas do Windows. Para melhor experiência, use o modo janela sem bordas. Alguns jogos em tela cheia exclusiva podem limitar overlays externos.</p>
+              </details>
+              
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span>O chat aparece na minha transmissão?</span>
+                  <span class="icon">+</span>
+                </summary>
+                <p class="faq-answer">Não! O aplicativo solicita ao Windows a exclusão da janela em métodos de captura compatíveis (OBS, Streamlabs, etc). Teste sempre antes de transmitir.</p>
+              </details>
+              
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span>Como posso responder às mensagens?</span>
+                  <span class="icon">+</span>
+                </summary>
+                <p class="faq-answer">Sim! O aplicativo tem login integrado. Você pode responder pelo overlay ou pelo painel lateral. Funciona com autenticação OAuth em Twitch, YouTube e Kick.</p>
+              </details>
+              
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span>Posso usar o OBS normalmente?</span>
+                  <span class="icon">+</span>
+                </summary>
+                <p class="faq-answer">Sim! O Ghost Chat é independente do OBS. Você pode usar ambos simultaneamente ou apenas o Ghost Chat se preferir.</p>
+              </details>
+              
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span>Funciona em laptops/secundárias?</span>
+                  <span class="icon">+</span>
+                </summary>
+                <p class="faq-answer">Sim! Funciona em qualquer PC com Windows 10 ou 11. Pode ser instalado múltiplas vezes com a mesma licença.</p>
+              </details>
+            </div>
+            
+            <h3>Técnico</h3>
+            
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span>Qual a diferença entre janela flutuante e sobreposição?</span>
+                  <span class="icon">+</span>
+                </summary>
+                <p class="faq-answer">Janela flutuante aparece como uma janela normal que pode ser movida. Sobreposição é transparente e não interfere com cliques no jogo.</p>
+              </details>
+              
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span>Como verifico se o overlay está funcionando?</span>
+                  <span class="icon">+</span>
+                </summary>
+                <p class="faq-answer">Ao conectar uma plataforma, o chat aparecerá instantaneamente. Use o botão de teste nas configurações do aplicativo.</p>
+              </details>
+              
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span>Posso usar com múltiplas plataformas ao mesmo tempo?</span>
+                  <span class="icon">+</span>
+                </summary>
+                <p class="faq-answer">Não simultaneamente, mas pode alternar entre Twitch, YouTube e Kick com um clique.</p>
+              </details>
+            </div>
+          </div>
+          
+          <!-- Comprar Section -->
+          <div>
+            <div class="card price-card">
+              <div class="card-inner">
+                <div class="price-top">
+                  <span>VALOR DE LANÇAMENTO</span>
+                  <span class="price-tag">LIMITADO</span>
+                </div>
+                
+                <div class="price">
+                  <span class="price-amount">R$ 19,90</span>
+                  <span class="price-caption">pagamento único</span>
+                </div>
+                
+                <div class="price-divider"></div>
+                
+                <p class="checkout-note">
+                  A compra será feita através de nosso parceiro seguro.<br>
+                  Você receberá o aplicativo por email imediatamente após o pagamento.
+                </p>
+                
+                <a href="checkout.html" class="btn btn-primary btn-block btn-lg" id="purchase-cta">
+                  <span>Comprar Agora - R$ 19,90</span>
+                </a>
+                
+                <small class="secure-note">
+                  Pagamento protegido por criptografia SSL • Processador seguro • 256-bit encryption
+                </small>
+              </div>
+            </div>
+            
+            <div class="card">
+              <div class="card-inner">
+                <h3>Garantia de Satisfação</h3>
+                <p>Você tem <strong>7 dias de garantia</strong> para testar o produto. Se não gostar, receba um reembolso integral.</p>
+                
+                <h4 style="margin-top: var(--space-lg); margin-bottom: var(--space-sm);">Garantimos:</h4>
+                <ul class="features-list">
+                  <li class="feature-item">✓ Pagamento 100% seguro</li>
+                  <li class="feature-item">✓ Suporte técnico rápido</li>
+                  <li class="feature-item">✓ Atualizações gratuitas 12 meses</li>
+                  <li class="feature-item">✓ Entrega instantânea</li>
+                </ul>
+              </div>
+            </div>
+            
+            <div class="card">
+              <div class="card-inner">
+                <h3>Precisa de ajuda?</h3>
+                <p>Não entendeu algo? Nos contate!</p>
+                <div class="contact-methods">
+                  <div class="contact-item">
+                    <i class="icon-email">✉</i>
+                    <span>contato@silxyst.com</span>
+                  </div>
+                  <div class="contact-item">
+                    <i class="icon-github">⤓</i>
+                    <span><a href="https://github.com/Silxyst/obs-ghost-chat/issues" target="_blank">GitHub Issues</a></span>
+                  </div>
+                  <div class="contact-item">
+                    <i class="icon-discord">💬</i>
+                    <span>Discord: #suporte</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Most Asked Questions -->
+    <section class="section section-light">
+      <div class="container">
+        <h2 class="text-center mb-lg">Perguntas mais feitas</h2>
+        
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>O pagamento é mensal?</span>
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-answer">Não! O preço de R$ 19,90 é um pagamento único. Você tem acesso vitalício ao produto com atualizações grátis por 12 meses.</p>
+          </details>
+          
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Receberei o software por onde?</span>
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-answer">Receberá um e-mail com o link de download imediatamente após confirmar o pagamento. Também pode baixar no seu account do Mercado Pago.</p>
+          </details>
+          
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Funciona em qualquer computador?</span>
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-answer">Sim! Instale quantas vezes quiser com a mesma licença. Funciona em qualquer PC com Windows 10 ou 11.</p>
+          </details>
+          
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Posso devolver o dinheiro?</span>
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-answer">Sim! Dentro dos primeiros 7 dias, entre em contato para reembolso. Sem burocracia, sem perguntas.</p>
+          </details>
+          
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>É confiável o Mercado Pago?</span>
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-answer">Sim! O Mercado Pago é uma plataforma confiável e regulamentada. Seu pagamento é protegido por criptografia SSL de 256 bits.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <a class="brand" href="../index.html"><span class="brand-mark">G</span><span>ghost chat<span class="brand-dot">.</span></span></a>
+      <span>© <span id="year"></span> Silxyst. Feito para a comunidade.</span>
+      <div class="footer-links">
+        <a href="../index.html">Início</a>
+        <a href="features.html">Recursos</a>
+        <a href="product.html">Produto</a>
+        <a href="about.html">Sobre</a>
+        <a href="blog.html">Blog</a>
+        <a href="../privacy.html">Privacidade</a>
+        <a href="../terms.html">Termos</a>
+      </div>
+    </div>
+  </footer>
+  
+  <script src="../script.js"></script>
+  <script src="../security-monitor.js"></script>
+</body>
+</html>

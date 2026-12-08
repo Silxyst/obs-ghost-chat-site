@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10070c">
+  <meta name="description" content="OBS Ghost Chat - Comprar por R$ 19,90. Checkout seguro via Mercado Pago.">
+  
+  <!-- Segurança -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.mercadopago.com.br https://www.mercadopago.com.br; style-src 'self' 'unsafe-inline'; img-src 'self' data:;">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  
+  <title>Checkout - OBS Ghost Chat</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+
+<body>
+  <!-- Anúncio -->
+  <div class="announcement">
+    <span class="status-dot"></span> 
+    <span class="announcement-text">Finalizando sua compra - Protegido por Mercado Pago</span>
+    <span class="announcement-sep">|</span>
+    <span class="timer">Oferta válida por: <span id="countdown">00:15:00</span></span>
+  </div>
+  
+  <header class="header">
+    <nav class="nav-bar container">
+      <a class="brand" href="../index.html" aria-label="OBS Ghost Chat, início">
+        <span class="brand-mark">G</span>
+        <span>ghost chat<span class="brand-dot">.</span></span>
+      </a>
+      
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span>+</span>
+      </button>
+      
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="features.html" class="nav-link">Recursos</a>
+        <a href="product.html" class="nav-link">Produto</a>
+        <a href="faq.html" class="nav-link">FAQ</a>
+        <a href="about.html" class="nav-link">Sobre</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+      </nav>
+      
+      <a class="btn btn-primary btn-sm" href="checkout.html" aria-label="Comprar OBS Ghost Chat" aria-current="page">
+        <span>Comprar</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Checkout Section -->
+    <section class="section section-light">
+      <div class="container">
+        <div class="checkout-container">
+          <!-- Order Summary -->
+          <div class="checkout-summary">
+            <h1>Finalizar Compra</h1>
+            <div class="card">
+              <div class="card-inner">
+                <h2>Resumo do Pedido</h2>
+                
+                <div class="order-item">
+                  <span class="item-name">OBS Ghost Chat</span>
+                  <span class="item-price">R$ 19,90</span>
+                </div>
+                
+                <div class="order-divider"></div>
+                
+                <div class="order-total">
+                  <span>Total</span>
+                  <span class="total-amount">R$ 19,90</span>
+                </div>
+                
+                <div class="coupon-section">
+                  <input type="text" placeholder="Código promocional" class="form-input">
+                  <button class="btn btn-sm btn-outline">Aplicar</button>
+                </div>
+                
+                <div class="checkout-security">
+                  <i class="icon-lock">🔒</i>
+                  <span> pagamento 100% seguro via Mercado Pago</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="checkout-guarantee">
+              <div class="card">
+                <div class="card-inner">
+                  <h3>Garantia de 7 Dias</h3>
+                  <p>Satisfeito ou seu dinheiro de volta. Sem perguntas.</p>
+                  <div class="features-list">
+                    <div class="feature-item">✓ Pagamento único</div>
+                    <div class="feature-item">✓ Garantia de 7 dias</div>
+                    <div class="feature-item">✓ Entrega instantânea</div>
+                    <div class="feature-item">✓ Suporte técnico</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Payment Processing -->
+          <div class="checkout-payment">
+            <div class="card payment-card">
+              <div class="card-inner">
+                <h2>Método de Pagamento</h2>
+                
+                <div class="payment-options">
+                  <div class="payment-method active" data-method="mercadopago">
+                    <div class="payment-icon">💳</div>
+                    <div>
+                      <strong>Mercado Pago</strong>
+                      <small>Boleto, Cartão, PIX, PayPal</small>
+                    </div>
+                  </div>
+                  
+                  <div class="payment-method" data-method="pix">
+                    <div class="payment-icon">📱</div>
+                    <div>
+                      <strong>PIX</strong>
+                      <small>Pagamento instantâneo</small>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="payment-btn-container">
+                  <button class="btn btn-primary btn-lg btn-block" id="checkout-button" onclick="initCheckout()">
+                    <span id="checkout-label">Continuar para Pagamento</span>
+                    <span class="btn-spinner" style="display: none;">
+                      <span class="spinner"></span>
+                    </span>
+                  </button>
+                </div>
+                
+                <div class="payment-note">
+                  <p>Seu email será solicitado após o pagamento para envio do aplicativo.</p>
+                  <p><strong>Importante:</strong> Certifique-se de usar um e-mail válido.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loading-overlay" style="display: none;">
+      <div class="loading-content card">
+        <div class="loading-icon">🛒</div>
+        <h3>Redirecionando para pagamento...</h3>
+        <p>Aguarde enquanto processamos seu pagamento seguro.</p>
+        <div class="spinner-container">
+          <div class="spinner"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <a class="brand" href="../index.html"><span class="brand-mark">G</span><span>ghost chat<span class="brand-dot">.</span></span></a>
+      <span>© <span id="year"></span> Silxyst. Feito para a comunidade.</span>
+      <div class="footer-links">
+        <a href="../index.html">Início</a>
+        <a href="features.html">Recursos</a>
+        <a href="product.html">Produto</a>
+        <a href="faq.html">FAQ</a>
+        <a href="about.html">Sobre</a>
+        <a href="blog.html">Blog</a>
+        <a href="../privacy.html">Privacidade</a>
+        <a href="../terms.html">Termos</a>
+      </div>
+    </div>
+  </footer>
+  
+  <script src="../script.js"></script>
+  <script src="../security-monitor.js"></script>
+  <script>
+    // Mercado Pago integration
+    function initCheckout() {
+      const button = document.getElementById('checkout-button');
+      const label = document.getElementById('checkout-label');
+      const spinner = document.querySelector('.btn-spinner');
+      
+      // Show loading state
+      button.classList.add('btn-loading');
+      button.classList.add('loading');
+      label.style.display = 'none';
+      spinner.style.display = 'block';
+      
+      // Simulate checkout initiation
+      setTimeout(() => {
+        // Mercado Pago checkout link (replace with actual integration)
+        const mercadoPagoUrl = 'https://www.mercadopago.com.br/br/carrinho/checkout?code=GS-OBGHOST-CHT';
+        
+        // Open in same tab for cleaner flow
+        window.location.href = mercadoPagoUrl;
+      }, 1500);
+    }
+    
+    // Alternative PIX direct payment simulation
+    function initiatePIX() {
+      // In a real implementation, this would call a backend endpoint
+      // to create a PIX payment and return the QR code or key
+      alert('PIX payment would be initiated here. Implement backend integration with Mercado Pago API.');
+    }
+    
+    // Handle payment method selection
+    document.querySelectorAll('.payment-method').forEach(method => {
+      method.addEventListener('click', function() {
+        document.querySelectorAll('.payment-method').forEach(m => m.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+    
+    // Form validation before checkout
+    function validateOrder() {
+      // Basic validation could be expanded
+      return true;
+    }
+  </script>
+</body>
+</html>
