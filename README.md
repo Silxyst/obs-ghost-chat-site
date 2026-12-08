@@ -1,17 +1,26 @@
-# OBS Ghost Chat — página oficial
+# OBS Ghost Chat — site oficial
 
-Landing page comercial do OBS Ghost Chat, projeto de Silxyst.
+Página comercial estática do OBS Ghost Chat, projeto de Silxyst.
 
 ## Publicação
 
-Este site é estático e pode ser hospedado gratuitamente pelo GitHub Pages.
+Hospedado gratuitamente pelo GitHub Pages:
 
-1. Ative GitHub Pages nas configurações do repositório, usando a branch `main` e a pasta `/ (root)`.
-2. Atualize os dados de preço e pagamento na seção `#comprar` do `index.html` quando a chave Pix ou link de checkout estiver definido.
-3. Revise as condições de venda, suporte, atualizações e entrega antes de aceitar pagamentos.
+- Site: https://silxyst.github.io/obs-ghost-chat-site/
+- Repositório: https://github.com/Silxyst/obs-ghost-chat-site
 
-## Projeto
+## Oferta apresentada
 
-[OBS Ghost Chat](https://github.com/Silxyst/obs-ghost-chat)
+- Preço sugerido: **R$ 19,90**, pagamento único.
+- O checkout permanece desativado até a configuração do meio de pagamento e do processo de entrega.
+- Não há chave Pix, QR Code ou link de pagamento publicado.
 
-Desenvolvido por [Silxyst](https://github.com/Silxyst).
+Antes de ativar as vendas, confirme o pacote entregue, o canal de suporte, as condições de atualização e a política de reembolso.
+
+## Transparência da licença
+
+O projeto original é distribuído sob licença MIT. O site informa que o preço proposto é pela distribuição/conveniência do pacote digital, não por exclusividade sobre o código-fonte. Preserve os avisos de copyright e a licença ao redistribuir.
+
+## Projeto original
+
+https://github.com/Silxyst/obs-ghost-chat
